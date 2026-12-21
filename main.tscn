@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bss2v3ed05kft"]
+
+[ext_resource type="PackedScene" uid="uid://mai7p833xtam" path="res://player.tscn" id="1_ig7tw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
+size = Vector2(1152, 40)
+
+[node name="Node2D" type="Node2D" unique_id=356263416]
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=324106027]
+position = Vector2(576, 620)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=303191607]
+shape = SubResource("RectangleShape2D_7dm0k")
+
+[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=1533646554]
+offset_left = -576.0
+offset_top = -20.0
+offset_right = 576.0
+offset_bottom = 20.0
+
+[node name="Player" parent="." unique_id=2088875421 instance=ExtResource("1_ig7tw")]
+position = Vector2(200, 300)
