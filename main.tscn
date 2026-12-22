@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ttwxygxhy8o4" path="res://art/tile.png" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://ctlk57kflbd6l" path="res://coin.tscn" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://bquotlk50wy6i" path="res://enemy.tscn" id="5_lquwl"]
+[ext_resource type="Script" uid="uid://bn0y3a16uas6" path="res://pause_menu.gd" id="6_7mycd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_onrkg"]
 texture = ExtResource("2_0xm2m")
@@ -54,3 +55,39 @@ position = Vector2(895, 348)
 
 [node name="Enemy" parent="." unique_id=1694640023 instance=ExtResource("5_lquwl")]
 position = Vector2(783, 560)
+
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=1846556482]
+process_mode = 3
+script = ExtResource("6_7mycd")
+
+[node name="ColorRect" type="ColorRect" parent="PauseMenu" unique_id=531959530]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02745098, 0, 0, 0.5882353)
+
+[node name="CenterContainer" type="CenterContainer" parent="PauseMenu" unique_id=343425989]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PauseMenu/CenterContainer" unique_id=81527931]
+layout_mode = 2
+
+[node name="PausedLabel" type="Label" parent="PauseMenu/CenterContainer/VBoxContainer" unique_id=670182540]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PauseMenu/CenterContainer/VBoxContainer" unique_id=506634217]
+layout_mode = 2
+text = "Resume"
+
+[node name="MenuButton" type="Button" parent="PauseMenu/CenterContainer/VBoxContainer" unique_id=525755229]
+layout_mode = 2
+text = "Main Menu"
