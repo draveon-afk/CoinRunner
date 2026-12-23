@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://mai7p833xtam"]
 
 [ext_resource type="Script" uid="uid://bymtefhxgioo5" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="AudioStream" uid="uid://ktsseec1ihss" path="res://audio/jump.wav" id="2_onrkg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
 size = Vector2(32, 48)
@@ -17,3 +18,7 @@ offset_top = -24.0
 offset_right = 16.0
 offset_bottom = 24.0
 color = Color(1, 0.024018943, 0.93004394, 1)
+
+[node name="jumpsound" type="AudioStreamPlayer2D" parent="." unique_id=1985189644]
+unique_name_in_owner = true
+stream = ExtResource("2_onrkg")

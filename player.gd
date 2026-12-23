@@ -7,6 +7,7 @@ extends CharacterBody2D
 @export var coyote_time: float = 0.1      # seconds you can still jump after leaving the ground
 
 var coyote_timer: float = 0.0             # counts down while in the air
+@onready var jump_sound: AudioStreamPlayer2D = $jumpsound
 
 func _physics_process(delta: float) -> void:
 	# Refill the coyote timer on the ground; count it down and apply gravity in the air.
@@ -20,7 +21,8 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump") and coyote_timer > 0.0:
 		velocity.y = jump_velocity
 		coyote_timer = 0.0  # prevents a second jump in mid-air
-
+		jump_sound.play()
+		
 	# Variable height: releasing early while still rising cuts the jump short.
 	if Input.is_action_just_released("jump") and velocity.y < 0.0:
 		velocity.y *= jump_cut
@@ -28,5 +30,5 @@ func _physics_process(delta: float) -> void:
 	# Horizontal movement (from Milestone 2).
 	var direction := Input.get_axis("move_left", "move_right")
 	velocity.x = direction * speed
-
+	
 	move_and_slide()

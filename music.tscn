@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bcoyc2i8ytn38"]
+
+[ext_resource type="AudioStream" uid="uid://xkg1clhinwe0" path="res://audio/5_bells_loop_0.ogg" id="1_3h6ak"]
+
+[node name="Music" type="AudioStreamPlayer2D" unique_id=397467010]
+stream = ExtResource("1_3h6ak")
+volume_db = -10.0
+autoplay = true
