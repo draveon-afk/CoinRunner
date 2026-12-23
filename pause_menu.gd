@@ -13,8 +13,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		toggle_pause()
 
 func toggle_pause() -> void:
+	if $"../EndScreen".visible:
+		return
 	get_tree().paused = not get_tree().paused
-	visible = get_tree().paused  # show the menu only while paused
+	visible = get_tree().paused
 
 func _on_menu_pressed() -> void:
 	get_tree().paused = false  # always unpause before leaving, or the next scene starts frozen

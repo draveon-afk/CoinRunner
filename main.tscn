@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://ctlk57kflbd6l" path="res://coin.tscn" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://bquotlk50wy6i" path="res://enemy.tscn" id="5_lquwl"]
 [ext_resource type="Script" uid="uid://bn0y3a16uas6" path="res://pause_menu.gd" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://crci3c6547y44" path="res://goal.tscn" id="7_272bh"]
+[ext_resource type="Script" uid="uid://bgkiughqyi2xo" path="res://end_screen.gd" id="8_5vw27"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_onrkg"]
 texture = ExtResource("2_0xm2m")
@@ -72,6 +74,8 @@ color = Color(0.02745098, 0, 0, 0.5882353)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -89,5 +93,54 @@ layout_mode = 2
 text = "Resume"
 
 [node name="MenuButton" type="Button" parent="PauseMenu/CenterContainer/VBoxContainer" unique_id=525755229]
+layout_mode = 2
+text = "Main Menu"
+
+[node name="Goal" parent="." unique_id=285908690 instance=ExtResource("7_272bh")]
+position = Vector2(1042, 448)
+
+[node name="EndScreen" type="CanvasLayer" parent="." unique_id=1349492165]
+process_mode = 3
+script = ExtResource("8_5vw27")
+
+[node name="ColorRect" type="ColorRect" parent="EndScreen" unique_id=1124412981]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.023529412, 0, 0, 0.5882353)
+
+[node name="CenterContainer" type="CenterContainer" parent="EndScreen" unique_id=749502097]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EndScreen/CenterContainer" unique_id=1986004766]
+layout_mode = 2
+
+[node name="ResultLabel" type="Label" parent="EndScreen/CenterContainer/VBoxContainer" unique_id=674697516]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "result"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FinalScoreLabel" type="Label" parent="EndScreen/CenterContainer/VBoxContainer" unique_id=2021138536]
+unique_name_in_owner = true
+layout_mode = 2
+text = "score : 0"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="EndScreen/CenterContainer/VBoxContainer" unique_id=1187887818]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Restart"
+
+[node name="MenuButton" type="Button" parent="EndScreen/CenterContainer/VBoxContainer" unique_id=1871662352]
+unique_name_in_owner = true
 layout_mode = 2
 text = "Main Menu"
