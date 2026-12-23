@@ -8,6 +8,7 @@ extends CharacterBody2D
 
 var coyote_timer: float = 0.0             # counts down while in the air
 @onready var jump_sound: AudioStreamPlayer2D = $jumpsound
+@onready var sprite: Sprite2D = $Sprite
 
 func _physics_process(delta: float) -> void:
 	# Refill the coyote timer on the ground; count it down and apply gravity in the air.
@@ -30,5 +31,8 @@ func _physics_process(delta: float) -> void:
 	# Horizontal movement (from Milestone 2).
 	var direction := Input.get_axis("move_left", "move_right")
 	velocity.x = direction * speed
+	
+	if direction != 0.0:
+		sprite.flip_h = direction < 0.0
 	
 	move_and_slide()

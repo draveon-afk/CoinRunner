@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bymtefhxgioo5" path="res://player.gd" id="1_4flbx"]
 [ext_resource type="AudioStream" uid="uid://ktsseec1ihss" path="res://audio/jump.wav" id="2_onrkg"]
+[ext_resource type="Texture2D" uid="uid://cr46mx88x315w" path="res://art/player.png" id="3_i3pqv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7dm0k"]
 size = Vector2(32, 48)
@@ -12,13 +13,10 @@ script = ExtResource("1_4flbx")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2065582562]
 shape = SubResource("RectangleShape2D_7dm0k")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=613940496]
-offset_left = -16.0
-offset_top = -24.0
-offset_right = 16.0
-offset_bottom = 24.0
-color = Color(1, 0.024018943, 0.93004394, 1)
-
 [node name="jumpsound" type="AudioStreamPlayer2D" parent="." unique_id=1985189644]
 unique_name_in_owner = true
 stream = ExtResource("2_onrkg")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=113699773]
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("3_i3pqv")
