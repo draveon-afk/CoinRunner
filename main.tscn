@@ -53,16 +53,16 @@ theme_override_font_sizes/font_size = 28
 text = "Score : 0"
 
 [node name="Coin" parent="." unique_id=1284065606 instance=ExtResource("4_1bvp3")]
-position = Vector2(100, 540)
+position = Vector2(100, 560)
 
 [node name="Coin2" parent="." unique_id=960209907 instance=ExtResource("4_1bvp3")]
-position = Vector2(320, 480)
+position = Vector2(320, 500)
 
 [node name="Coin3" parent="." unique_id=273666453 instance=ExtResource("4_1bvp3")]
-position = Vector2(512, 416)
+position = Vector2(512, 436)
 
 [node name="Coin4" parent="." unique_id=1733408226 instance=ExtResource("4_1bvp3")]
-position = Vector2(703, 493)
+position = Vector2(703, 500)
 
 [node name="Coin5" parent="." unique_id=1908689548 instance=ExtResource("4_1bvp3")]
 position = Vector2(895, 348)

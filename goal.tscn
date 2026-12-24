@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://crci3c6547y44"]
 
 [ext_resource type="Script" uid="uid://btu1kf1s42hu5" path="res://goal.gd" id="1_6k3qi"]
+[ext_resource type="Texture2D" uid="uid://cvdn3brb7emi1" path="res://art/flag.png" id="2_0qle8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0qle8"]
 size = Vector2(32, 64)
@@ -11,9 +12,7 @@ script = ExtResource("1_6k3qi")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2040512942]
 shape = SubResource("RectangleShape2D_0qle8")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=866190249]
-offset_left = -16.0
-offset_top = -32.0
-offset_right = 16.0
-offset_bottom = 32.0
-color = Color(0.016344547, 1, 0.19467652, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1565426576]
+position = Vector2(20, 27)
+scale = Vector2(4.6, 4.6)
+texture = ExtResource("2_0qle8")

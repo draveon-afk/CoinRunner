@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ctlk57kflbd6l"]
 
 [ext_resource type="Script" uid="uid://5pd3kfxow40x" path="res://coin.gd" id="1_d5gmh"]
+[ext_resource type="Texture2D" uid="uid://b5wija3foxm41" path="res://art/coin.png" id="2_0t63x"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4flbx"]
 
@@ -10,9 +11,6 @@ script = ExtResource("1_d5gmh")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1446915540]
 shape = SubResource("CircleShape2D_4flbx")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=961605757]
-offset_left = -10.0
-offset_top = -10.0
-offset_right = 10.0
-offset_bottom = 10.0
-color = Color(0.996943, 1, 0.10694963, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1152105678]
+scale = Vector2(0.015, 0.015)
+texture = ExtResource("2_0t63x")
